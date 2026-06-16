@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seminário ENEM — Inteligência Artificial no Mercado de Trabalho</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<div class="progress-bar"><div id="progress"></div></div>
+
+<div class="slide-counter">
+  <span id="currentSlide">1</span><span class="sep">/</span><span id="totalSlides">18</span>
+</div>
+
+<button class="nav-btn prev" aria-label="Slide anterior"><i class="fas fa-chevron-left"></i></button>
+<button class="nav-btn next" aria-label="Próximo slide"><i class="fas fa-chevron-right"></i></button>
+
+<div class="presentation">
+
+<!-- ══ SLIDE 1 — CAPA ══ -->
+<section class="slide active" data-index="0">
+  <div class="content center">
+    <div class="eyebrow">Seminário ENEM · Tecnologia e Comportamento</div>
+    <h1 class="main-title">Impactos e Desafios Éticos da<br><span class="accent">Inteligência Artificial</span><br>no Mercado de Trabalho Brasileiro</h1>
+    <div class="glass-card meta-card">
+      <div class="meta-row"><i class="fas fa-users"></i><span><strong>Integrantes:</strong> (nomes)</span></div>
+      <div class="meta-row"><i class="fas fa-chalkboard"></i><span><strong>Turma:</strong> (turma)</span></div>
+      <div class="meta-row"><i class="fas fa-calendar"></i><span><strong>Data:</strong> 25/06/2026</span></div>
+    </div>
+    <p class="subtitle-hint">Use as setas ← → ou deslize para navegar</p>
+  </div>
+</section>
+
+<!-- ══ SLIDE 2 — INTRODUÇÃO ══ -->
+<section class="slide" data-index="1">
+  <div class="content">
+    <div class="eyebrow">Contexto</div>
+    <h1>Introdução</h1>
+    <div class="highlight-box">
+      <i class="fas fa-quote-left quote-icon"></i>
+      <h2>"Você confiaria que uma máquina decidisse se você será contratado ou demitido?"</h2>
+    </div>
+    <p>Essa situação já é realidade em milhares de empresas ao redor do mundo — e no Brasil. Sistemas de Inteligência Artificial analisam currículos, monitoram produtividade e automatizam decisões que antes dependiam exclusivamente de julgamento humano.</p>
+    <p>O uso da IA no ambiente de trabalho representa uma das maiores transformações econômicas e sociais do século XXI. Se, por um lado, aumenta a eficiência e reduz custos operacionais, por outro levanta questões éticas urgentes:</p>
+    <div class="pill-list">
+      <span class="pill">🔐 Privacidade dos trabalhadores</span>
+      <span class="pill">⚖️ Discriminação algorítmica</span>
+      <span class="pill">📉 Exclusão de trabalhadores vulneráveis</span>
+      <span class="pill">🧠 Desvalorização do trabalho humano</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 3 — O QUE É IA ══ -->
+<section class="slide" data-index="2">
+  <div class="content">
+    <div class="eyebrow">Conceito Base</div>
+    <h1>O que é Inteligência Artificial?</h1>
+    <p>A Inteligência Artificial é um campo da Ciência da Computação que desenvolve sistemas capazes de <strong>aprender com dados, reconhecer padrões e tomar decisões</strong> de forma autônoma — sem serem explicitamente programados para cada situação.</p>
+    <div class="two-col">
+      <div>
+        <h3 class="col-title">Tipos de IA</h3>
+        <ul class="detail-list">
+          <li><strong>IA Estreita (Weak AI):</strong> especializada em uma única tarefa — ex.: reconhecimento facial, recomendação de filmes.</li>
+          <li><strong>IA Geral (AGI):</strong> ainda teórica; teria capacidade cognitiva equivalente à humana em qualquer domínio.</li>
+          <li><strong>Machine Learning:</strong> a máquina aprende a partir de exemplos sem regras fixas programadas.</li>
+          <li><strong>Deep Learning:</strong> redes neurais artificiais que imitam o funcionamento do cérebro humano.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="col-title">Exemplos no Cotidiano</h3>
+        <div class="icon-grid">
+          <div class="icon-item">🤖<span>ChatGPT / Gemini</span></div>
+          <div class="icon-item">📱<span>Siri e Alexa</span></div>
+          <div class="icon-item">👁️<span>Reconhecimento Facial</span></div>
+          <div class="icon-item">🚕<span>Uber / iFood</span></div>
+          <div class="icon-item">📄<span>Triagem de Currículos</span></div>
+          <div class="icon-item">🏦<span>Análise de Crédito</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 4 — 4ª REVOLUÇÃO INDUSTRIAL ══ -->
+<section class="slide" data-index="3">
+  <div class="content">
+    <div class="eyebrow">Contexto Histórico</div>
+    <h1>As Revoluções Industriais</h1>
+    <p>A história da humanidade é marcada por saltos tecnológicos que transformaram profundamente o trabalho e a sociedade. Estamos vivendo a <strong>quarta</strong> dessas grandes rupturas.</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="t-num">1ª</div>
+        <h3>1760–1840</h3>
+        <p>Máquina a vapor, tear mecânico. Substituição do trabalho manual artesanal pela produção fabril. Surgimento do operariado urbano.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="t-num">2ª</div>
+        <h3>1870–1914</h3>
+        <p>Eletricidade, aço, petróleo. Ford e a linha de montagem. Produção em massa e o nascimento do consumo moderno.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="t-num">3ª</div>
+        <h3>1960–2000</h3>
+        <p>Transistores, computadores pessoais e internet. Digitalização da informação e globalização econômica.</p>
+      </div>
+      <div class="timeline-item destaque">
+        <div class="t-num glow">4ª</div>
+        <h3>2010–presente</h3>
+        <p>IA, big data, robótica avançada, IoT. Fronteira entre o físico, digital e biológico. <strong>Automação inteligente do trabalho cognitivo.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 5 — DADOS ESTATÍSTICOS ══ -->
+<section class="slide" data-index="4">
+  <div class="content">
+    <div class="eyebrow">Números que Importam</div>
+    <h1>O Impacto em Dados</h1>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">85<span>mi</span></div>
+        <p>empregos podem ser eliminados até 2025 pela automação, segundo o Fórum Econômico Mundial (WEF, 2020).</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">97<span>mi</span></div>
+        <p>novos empregos serão criados — mas exigem qualificação digital avançada que a maioria dos trabalhadores ainda não possui.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">54<span>%</span></div>
+        <p>dos trabalhadores precisarão de requalificação significativa nos próximos 3 anos, segundo o mesmo relatório.</p>
+      </div>
+    </div>
+    <h3 class="sub-heading">Setores mais ameaçados no Brasil</h3>
+    <div class="bar-list">
+      <div class="bar-item"><span>Telemarketing</span><div class="bar" style="width:92%"><span>92%</span></div></div>
+      <div class="bar-item"><span>Caixa de banco</span><div class="bar" style="width:85%"><span>85%</span></div></div>
+      <div class="bar-item"><span>Operador logístico</span><div class="bar" style="width:78%"><span>78%</span></div></div>
+      <div class="bar-item"><span>Atendimento ao cliente</span><div class="bar" style="width:74%"><span>74%</span></div></div>
+      <div class="bar-item"><span>Operador industrial</span><div class="bar" style="width:69%"><span>69%</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 6 — DESAFIOS ÉTICOS ══ -->
+<section class="slide" data-index="5">
+  <div class="content">
+    <div class="eyebrow">O Problema Central</div>
+    <h1>Por que isso é um Desafio Ético?</h1>
+    <p>A ética estuda o que é certo, justo e humano. A IA, por ser desenvolvida por pessoas com vieses e interesses, <strong>não é neutra</strong>. Cada algoritmo carrega escolhas que podem prejudicar grupos específicos.</p>
+    <div class="ethics-grid">
+      <div class="ethics-card">
+        <div class="e-icon">⚠️</div>
+        <h3>Desemprego Tecnológico</h3>
+        <p>Diferente das revoluções anteriores, a IA automatiza tarefas <em>cognitivas</em> — não só físicas. Advogados, contadores, jornalistas e médicos também estão sujeitos.</p>
+      </div>
+      <div class="ethics-card">
+        <div class="e-icon">🌐</div>
+        <h3>Desigualdade Digital</h3>
+        <p>No Brasil, 84 milhões de pessoas têm acesso limitado à internet. Sem inclusão digital, a IA aprofunda a exclusão social já existente.</p>
+      </div>
+      <div class="ethics-card">
+        <div class="e-icon">❌</div>
+        <h3>Preconceito Algorítmico</h3>
+        <p>Em 2018, a Amazon abandonou uma IA de recrutamento que discriminava mulheres — porque foi treinada com histórico de contratações historicamente masculinas.</p>
+      </div>
+      <div class="ethics-card">
+        <div class="e-icon">🔒</div>
+        <h3>Vigilância e Privacidade</h3>
+        <p>Sistemas monitoram pausas, expressões faciais, e-mails e localização dos trabalhadores em tempo real, sem transparência sobre como esses dados são usados.</p>
+      </div>
+      <div class="ethics-card">
+        <div class="e-icon">🤖</div>
+        <h3>Desumanização das Relações</h3>
+        <p>Quando uma máquina decide demissões, promoções e salários, o trabalhador perde o direito ao diálogo, à explicação e à contestação.</p>
+      </div>
+      <div class="ethics-card">
+        <div class="e-icon">🧾</div>
+        <h3>Falta de Responsabilização</h3>
+        <p>Se um algoritmo comete um erro grave, quem responde? A empresa? O desenvolvedor? Ainda não existe uma legislação clara sobre isso no Brasil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 7 — BAUMAN ══ -->
+<section class="slide" data-index="6">
+  <div class="content">
+    <div class="eyebrow">Pensador · Sociologia</div>
+    <h1>Zygmunt Bauman</h1>
+    <h2 class="thinker-sub">Modernidade Líquida (2001)</h2>
+    <div class="two-col thinker-layout">
+      <div>
+        <p>O sociólogo polonês Bauman argumenta que vivemos em uma era onde as estruturas sociais se tornaram <strong>"líquidas"</strong>: instáveis, fluidas e em constante transformação. Emprego fixo, carreira longa na mesma empresa e estabilidade profissional são relíquias do passado.</p>
+        <p>Na modernidade líquida, o trabalhador precisa se reinventar constantemente — e quem não consegue se adaptar à velocidade das mudanças tecnológicas fica para trás. A IA intensifica essa lógica ao acelerar a obsolescência de habilidades.</p>
+        <blockquote>"A única certeza é a incerteza."</blockquote>
+        <p class="connection-tag">🔗 <strong>Conexão com o tema:</strong> A precarização das relações de trabalho mediadas por algoritmos (como no caso dos entregadores de app) é um exemplo concreto da "liquidez" descrita por Bauman.</p>
+      </div>
+      <div class="thinker-bio">
+        <div class="bio-card">
+          <div class="bio-name">Zygmunt Bauman</div>
+          <div class="bio-dates">1925 – 2017</div>
+          <ul class="bio-list">
+            <li>Nasceu na Polônia, viveu no Reino Unido</li>
+            <li>Professor emérito em Leeds</li>
+            <li>Obras: <em>Modernidade Líquida, Amor Líquido, Vidas Desperdiçadas</em></li>
+            <li>Analisou consumo, identidade e exclusão social</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 8 — BOURDIEU ══ -->
+<section class="slide" data-index="7">
+  <div class="content">
+    <div class="eyebrow">Pensador · Sociologia</div>
+    <h1>Pierre Bourdieu</h1>
+    <h2 class="thinker-sub">Capital Cultural e Reprodução Social</h2>
+    <div class="two-col thinker-layout">
+      <div>
+        <p>Bourdieu identificou que a sociedade é estruturada por diferentes formas de <strong>capital</strong> — não só econômico, mas também cultural (educação, conhecimento) e social (relações e redes de influência).</p>
+        <p>Quem nasce em famílias com mais capital cultural já começa a vida com vantagem. No contexto da IA, isso se traduz em <strong>acesso desigual à qualificação tecnológica</strong>: filhos de famílias abastadas aprendem programação, enquanto jovens de periferias mal têm acesso a computadores.</p>
+        <p>Bourdieu chamou esse processo de <strong>"reprodução social"</strong>: as desigualdades de origem se perpetuam de geração em geração, disfarçadas de mérito individual.</p>
+        <p class="connection-tag">🔗 <strong>Conexão com o tema:</strong> No Brasil, onde 37% das crianças vivem em pobreza, a IA pode aprofundar ainda mais a exclusão histórica se não houver políticas públicas de inclusão digital.</p>
+      </div>
+      <div class="thinker-bio">
+        <div class="bio-card">
+          <div class="bio-name">Pierre Bourdieu</div>
+          <div class="bio-dates">1930 – 2002</div>
+          <ul class="bio-list">
+            <li>Sociólogo francês de origem humilde</li>
+            <li>Professor no Collège de France</li>
+            <li>Obras: <em>A Distinção, O Capital, Reprodução</em></li>
+            <li>Criticou como a escola legitima desigualdades</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 9 — DURKHEIM ══ -->
+<section class="slide" data-index="8">
+  <div class="content">
+    <div class="eyebrow">Pensador · Sociologia</div>
+    <h1>Émile Durkheim</h1>
+    <h2 class="thinker-sub">Anomia Social e Coesão Coletiva</h2>
+    <div class="two-col thinker-layout">
+      <div>
+        <p>Durkheim cunhou o conceito de <strong>anomia</strong>: um estado de ruptura das normas e laços sociais, provocado por mudanças rápidas na sociedade. Quando as regras do jogo mudam mais depressa do que as pessoas conseguem se adaptar, emerge o sentimento de desorientação, insegurança e vazio social.</p>
+        <p>A automação em massa pode gerar exatamente esse efeito. Comunidades inteiras cujas economias dependem de um único setor (como indústria têxtil ou call centers) podem entrar em colapso social quando a IA eliminar esses empregos de uma vez.</p>
+        <blockquote>"O indivíduo é um produto da sociedade. Sem ela, ele não tem identidade."</blockquote>
+        <p class="connection-tag">🔗 <strong>Conexão com o tema:</strong> O aumento do desemprego estrutural causado pela IA pode levar à anomia em regiões dependentes de empregos automatizáveis, aumentando criminalidade, evasão escolar e instabilidade familiar.</p>
+      </div>
+      <div class="thinker-bio">
+        <div class="bio-card">
+          <div class="bio-name">Émile Durkheim</div>
+          <div class="bio-dates">1858 – 1917</div>
+          <ul class="bio-list">
+            <li>Fundador da Sociologia como ciência</li>
+            <li>Professor na Universidade de Paris</li>
+            <li>Obras: <em>O Suicídio, A Divisão do Trabalho Social, As Formas Elementares da Vida Religiosa</em></li>
+            <li>Estudou coesão social e solidariedade</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 10 — LEGISLAÇÃO ══ -->
+<section class="slide" data-index="9">
+  <div class="content">
+    <div class="eyebrow">Direito e Regulamentação</div>
+    <h1>O Que Diz a Legislação?</h1>
+    <p>O Brasil ainda está construindo seu arcabouço jurídico para regular a IA. Algumas leis já existentes se aplicam parcialmente, mas há lacunas importantes.</p>
+    <div class="law-grid">
+      <div class="law-card">
+        <div class="law-badge">CF/88</div>
+        <h3>Constituição Federal</h3>
+        <p><strong>Art. 6º:</strong> O trabalho é um direito social fundamental. <strong>Art. 7º:</strong> Garante proteção contra automação, prevendo direito à requalificação profissional. <strong>Art. 5º:</strong> Proteção à privacidade e à vida íntima.</p>
+      </div>
+      <div class="law-card">
+        <div class="law-badge">LGPD</div>
+        <h3>Lei Geral de Proteção de Dados</h3>
+        <p>Lei 13.709/2018. Regula o uso de dados pessoais por empresas. <strong>Art. 20:</strong> Garante ao cidadão o direito de questionar decisões automatizadas que o afetem — como a reprovação de crédito por IA.</p>
+      </div>
+      <div class="law-card">
+        <div class="law-badge">PL 2338</div>
+        <h3>PL da Regulação da IA</h3>
+        <p>Projeto de Lei aprovado no Senado em 2024. Classifica sistemas de IA por <strong>nível de risco</strong> (baixo, médio e alto). IA de alto risco — como triagem de empregos — terá exigências rigorosas de transparência e auditoria.</p>
+      </div>
+      <div class="law-card">
+        <div class="law-badge">CLT</div>
+        <h3>Consolidação das Leis do Trabalho</h3>
+        <p>Não abrange especificamente a gestão algorítmica. Há um vácuo legal sobre monitoramento digital de trabalhadores, o que cria insegurança jurídica para empresas e trabalhadores.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 11 — TEMPOS MODERNOS ══ -->
+<section class="slide" data-index="10">
+  <div class="content">
+    <div class="eyebrow">Referência Cultural · Cinema</div>
+    <h1>Tempos Modernos (1936)</h1>
+    <h2 class="thinker-sub">Charlie Chaplin — Uma Crítica que Ainda Ressoa</h2>
+    <div class="two-col">
+      <div>
+        <p>No filme, Chaplin interpreta um operário que enlouquece de tanto apertar parafusos em uma linha de montagem automatizada. A metáfora é poderosa: o trabalhador vira uma engrenagem da máquina, perdendo sua humanidade e autonomia.</p>
+        <p>O filme questiona: <strong>a tecnologia existe para servir ao ser humano ou para subordiná-lo?</strong> Essa pergunta, feita em 1936, é mais urgente hoje do que nunca.</p>
+        <p>Em 2024, trabalhadores de galpões da Amazon relataram que algoritmos controlam cada segundo de sua jornada: quanto tempo podem ir ao banheiro, quando devem pausar, quantas embalagens por hora. A ficção de Chaplin virou rotina.</p>
+        <p class="connection-tag">🔗 <strong>Conexão com o ENEM:</strong> Serve para ilustrar como a desumanização do trabalho não é fenômeno novo — e como a IA pode representar uma versão amplificada e mais sofisticada desse mesmo processo histórico.</p>
+      </div>
+      <div class="movie-card">
+        <div class="movie-icon">🎬</div>
+        <div class="movie-title">Tempos Modernos</div>
+        <div class="movie-meta">Direção: Charlie Chaplin · EUA, 1936</div>
+        <ul class="bio-list">
+          <li>Filme silencioso, última obra de Chaplin como Carlitos</li>
+          <li>Crítica ao fordismo e à desumanização industrial</li>
+          <li>Proibido em países nazistas e fascistas</li>
+          <li>Considerado um dos maiores filmes da história</li>
+        </ul>
+        <div class="movie-quote">"A máquina deve ser escrava do homem, não seu senhor."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 12 — BLACK MIRROR ══ -->
+<section class="slide" data-index="11">
+  <div class="content">
+    <div class="eyebrow">Referência Cultural · Série</div>
+    <h1>Black Mirror</h1>
+    <h2 class="thinker-sub">Ficção Científica como Espelho da Realidade</h2>
+    <div class="two-col">
+      <div>
+        <p>A série britânica explora as consequências perturbadoras de tecnologias que já existem ou estão próximas de existir. Cada episódio é um experimento mental sobre onde a inovação sem ética pode nos levar.</p>
+        <h3 class="col-title">Episódios Relevantes para o Tema</h3>
+        <ul class="detail-list">
+          <li><strong>"Nosedive" (T3E1):</strong> Pessoas são avaliadas por algoritmos sociais que determinam seu acesso a empregos, moradias e serviços. Já existe no crédito social chinês.</li>
+          <li><strong>"The Entire History of You" (T1E3):</strong> Memória gravada e acessível gera vigilância e controle absolutos sobre a vida privada.</li>
+          <li><strong>"Fifteen Million Merits" (T1E2):</strong> Trabalhadores pedalando em ciclos para gerar energia, alienados por telas — metáfora do trabalho digital precarizado.</li>
+        </ul>
+        <p class="connection-tag">🔗 <strong>Conexão com o tema:</strong> Sistemas de score de crédito, monitoramento de funcionários e triagem automatizada de currículos são versões reais dos cenários distópicos da série.</p>
+      </div>
+      <div class="movie-card">
+        <div class="movie-icon">📺</div>
+        <div class="movie-title">Black Mirror</div>
+        <div class="movie-meta">Charlie Brooker · Reino Unido, 2011–presente</div>
+        <ul class="bio-list">
+          <li>7 temporadas, disponível na Netflix</li>
+          <li>Cada episódio é uma história independente</li>
+          <li>Ganhou Emmy de Melhor Série de TV</li>
+          <li>"Black Mirror" = a tela apagada refletindo o rosto do espectador</li>
+        </ul>
+        <div class="movie-quote">"Toda tecnologia é uma extensão de nós mesmos — inclusive nossos piores instintos."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 13 — 1984 ══ -->
+<section class="slide" data-index="12">
+  <div class="content">
+    <div class="eyebrow">Referência Cultural · Literatura</div>
+    <h1>1984</h1>
+    <h2 class="thinker-sub">George Orwell — O Totalitarismo da Vigilância</h2>
+    <div class="two-col">
+      <div>
+        <p>Publicado em 1949, o romance distópico de Orwell descreve um Estado totalitário que monitora cada ação, pensamento e palavra de seus cidadãos através do "Grande Irmão" (Big Brother). A privacidade foi abolida e o pensamento dissidente é crime.</p>
+        <p>A obra antecipou com espantosa precisão tecnologias como: câmeras de segurança onipresentes, monitoramento de comunicações digitais, manipulação de informação em massa e algoritmos de previsão de comportamento.</p>
+        <p>No ambiente corporativo de hoje, sistemas de IA monitoram e-mails, mensagens, tempo de tela, cliques e pausas dos trabalhadores — criando um "Grande Irmão Corporativo".</p>
+        <p class="connection-tag">🔗 <strong>Conexão com a LGPD:</strong> A Lei Geral de Proteção de Dados surge exatamente para criar limites ao poder de vigilância que Orwell imaginou. Sem regulação, a distopia pode ser real.</p>
+      </div>
+      <div class="movie-card">
+        <div class="movie-icon">📖</div>
+        <div class="movie-title">1984</div>
+        <div class="movie-meta">George Orwell · Reino Unido, 1949</div>
+        <ul class="bio-list">
+          <li>Título original: <em>Nineteen Eighty-Four</em></li>
+          <li>Mais de 30 milhões de cópias vendidas</li>
+          <li>Cunhou termos como "doublethink", "newspeak", "Big Brother"</li>
+          <li>Escrito enquanto Orwell estava gravemente doente</li>
+        </ul>
+        <div class="movie-quote">"Big Brother is watching you."<br>— O Grande Irmão está te observando.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 14 — CASO REAL ══ -->
+<section class="slide" data-index="13">
+  <div class="content">
+    <div class="eyebrow">Caso Real · Brasil</div>
+    <h1>Algoritmos que Gerenciam Pessoas</h1>
+    <h2 class="thinker-sub">O Caso dos Trabalhadores de Aplicativos no Brasil</h2>
+    <div class="case-layout">
+      <div class="case-facts">
+        <h3>O que está acontecendo?</h3>
+        <p>Mais de <strong>1,5 milhão de brasileiros</strong> trabalham como entregadores e motoristas de aplicativos. Sua jornada inteira é controlada por algoritmos: quais pedidos recebem, quanto ganham, quando são desativados da plataforma.</p>
+        <ul class="detail-list">
+          <li>O trabalhador pode ser <strong>"desativado"</strong> (demitido) sem falar com nenhum humano</li>
+          <li>Avaliações por clientes baseadas em percepções subjetivas definem a permanência na plataforma</li>
+          <li>Trabalhadores relatam bloqueios injustificados sem direito a explicação ou recurso</li>
+          <li>Sem vínculo empregatício, ficam sem FGTS, férias, 13º ou auxílio-doença</li>
+        </ul>
+      </div>
+      <div class="case-consequence">
+        <h3>O Que Isso Revela?</h3>
+        <div class="consequence-item">
+          <span class="con-icon">⚖️</span>
+          <p><strong>Lacuna jurídica:</strong> A CLT não enquadra esses trabalhadores. O PL 12/2024 tentou criar regulação, mas enfrenta resistência das plataformas.</p>
+        </div>
+        <div class="consequence-item">
+          <span class="con-icon">📊</span>
+          <p><strong>Precarização:</strong> 79% dos entregadores ganham menos de 1 salário mínimo por hora, segundo pesquisa da REMIR Trabalho (2020).</p>
+        </div>
+        <div class="consequence-item">
+          <span class="con-icon">🔍</span>
+          <p><strong>Opacidade algorítmica:</strong> As empresas não revelam como funcionam seus algoritmos de precificação e desativação.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 15 — PROPOSTA 1 ══ -->
+<section class="slide" data-index="14">
+  <div class="content">
+    <div class="eyebrow">Proposta de Intervenção · 1/2</div>
+    <h1>Programa Nacional de Qualificação Digital</h1>
+    <p>A exclusão digital é uma das maiores ameaças que a expansão da IA representa para o Brasil. A proposta é a criação de um <strong>programa federal estruturado</strong>, inspirado em iniciativas como o Pronatec, voltado especificamente para a era da automação.</p>
+    <div class="proposal-grid">
+      <div class="proposal-item">
+        <div class="p-icon">🏫</div>
+        <h3>Escolas Públicas</h3>
+        <p>Inclusão obrigatória de disciplinas de pensamento computacional, ética digital e programação básica no currículo do Ensino Médio a partir do 1º ano.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">🎓</div>
+        <h3>Universidades Federais</h3>
+        <p>Cursos de extensão gratuitos em inteligência artificial, análise de dados e cibersegurança abertos à comunidade, com emissão de certificado reconhecido pelo MEC.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">👷</div>
+        <h3>Trabalhadores Desempregados</h3>
+        <p>Requalificação emergencial para trabalhadores de setores ameaçados (telemarketing, bancos, logística) com bolsa-auxílio durante o período de formação.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">🌐</div>
+        <h3>Inclusão Periférica</h3>
+        <p>Parceria com municípios para criação de telecentros comunitários com internet de alta velocidade, professores capacitados e computadores nas 5.570 cidades brasileiras.</p>
+      </div>
+    </div>
+    <p class="agent-note">⚙️ <strong>Agente:</strong> Ministério da Educação em parceria com o Ministério do Trabalho e o setor privado (via renúncia fiscal para empresas que patrocinarem cursos).</p>
+  </div>
+</section>
+
+<!-- ══ SLIDE 16 — PROPOSTA 2 ══ -->
+<section class="slide" data-index="15">
+  <div class="content">
+    <div class="eyebrow">Proposta de Intervenção · 2/2</div>
+    <h1>Regulação Transparente dos Algoritmos</h1>
+    <p>Não basta qualificar as pessoas — é preciso também <strong>regular o poder das empresas</strong> que usam IA para tomar decisões sobre a vida dos trabalhadores.</p>
+    <div class="proposal-grid">
+      <div class="proposal-item">
+        <div class="p-icon">🔍</div>
+        <h3>Auditoria Obrigatória</h3>
+        <p>Empresas com mais de 50 funcionários que usem IA em processos de RH devem submeter seus algoritmos a auditorias anuais por órgão independente vinculado ao MTE.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">📋</div>
+        <h3>Direito à Explicação</h3>
+        <p>Todo trabalhador afetado por decisão automatizada (demissão, rejeição em processo seletivo, punição) deve receber, por escrito, os critérios utilizados e ter direito a contestação humana.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">⚖️</div>
+        <h3>Responsabilidade Civil</h3>
+        <p>Atualização do Código Civil para responsabilizar empresas por danos causados por decisões algorítmicas discriminatórias, com indenização automática por dano moral.</p>
+      </div>
+      <div class="proposal-item">
+        <div class="p-icon">🛡️</div>
+        <h3>Proteção do Trabalhador de App</h3>
+        <p>Regulamentação do vínculo empregatício para trabalhadores de plataformas digitais, garantindo direitos trabalhistas básicos sem eliminar a flexibilidade de horários.</p>
+      </div>
+    </div>
+    <p class="agent-note">⚙️ <strong>Agente:</strong> Congresso Nacional, Autoridade Nacional de Proteção de Dados (ANPD) e Ministério do Trabalho e Emprego.</p>
+  </div>
+</section>
+
+<!-- ══ SLIDE 17 — SÍNTESE ══ -->
+<section class="slide" data-index="16">
+  <div class="content">
+    <div class="eyebrow">Síntese Argumentativa</div>
+    <h1>Conectando os Argumentos</h1>
+    <div class="synthesis-map">
+      <div class="syn-row">
+        <div class="syn-node problem">
+          <h3>Problema Central</h3>
+          <p>IA transforma o mercado de trabalho sem inclusão ou regulação adequadas</p>
+        </div>
+      </div>
+      <div class="syn-arrows">↓ gera ↓</div>
+      <div class="syn-row three">
+        <div class="syn-node cause">
+          <h3>Bauman</h3>
+          <p>Instabilidade e incerteza permanentes na carreira</p>
+        </div>
+        <div class="syn-node cause">
+          <h3>Bourdieu</h3>
+          <p>Desigualdade digital reproduz exclusão social histórica</p>
+        </div>
+        <div class="syn-node cause">
+          <h3>Durkheim</h3>
+          <p>Desemprego em massa leva à anomia e ruptura social</p>
+        </div>
+      </div>
+      <div class="syn-arrows">↓ comprovado por ↓</div>
+      <div class="syn-row three">
+        <div class="syn-node ref">
+          <h3>Tempos Modernos</h3>
+          <p>Desumanização do trabalho</p>
+        </div>
+        <div class="syn-node ref">
+          <h3>Black Mirror / 1984</h3>
+          <p>Vigilância e perda de autonomia</p>
+        </div>
+        <div class="syn-node ref">
+          <h3>Caso dos Apps</h3>
+          <p>Precarização real no Brasil</p>
+        </div>
+      </div>
+      <div class="syn-arrows">↓ combatido por ↓</div>
+      <div class="syn-row">
+        <div class="syn-node solution">
+          <h3>Solução</h3>
+          <p>Qualificação digital inclusiva + Regulação ética dos algoritmos + Garantia de direitos trabalhistas</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SLIDE 18 — CONCLUSÃO ══ -->
+<section class="slide" data-index="17">
+  <div class="content center">
+    <div class="eyebrow">Conclusão</div>
+    <h1>A Tecnologia Precisa Ter Rosto Humano</h1>
+    <p class="concl-text">A Inteligência Artificial não é boa nem má por natureza — ela reflete os valores, os interesses e as escolhas de quem a desenvolve e de quem a regulamenta. O verdadeiro desafio ético não é parar o avanço tecnológico, mas garantir que ele <strong>aconteça com justiça social.</strong></p>
+    <div class="conclusion-pills">
+      <div class="con-pill">✅ Inclusão digital como direito universal</div>
+      <div class="con-pill">✅ Qualificação profissional contínua e gratuita</div>
+      <div class="con-pill">✅ Transparência e auditoria dos algoritmos</div>
+      <div class="con-pill">✅ Respeito à privacidade e dignidade do trabalhador</div>
+      <div class="con-pill">✅ Regulamentação clara da responsabilidade da IA</div>
+    </div>
+    <div class="quote-final">
+      "A tecnologia deve servir à humanidade — e não substituir os valores que tornam a humanidade possível."
+    </div>
+    <p class="thanks">Obrigado pela atenção 🙏</p>
+  </div>
+</section>
+
+</div><!-- /presentation -->
+
+<script src="script.js"></script>
+</body>
+</html>
